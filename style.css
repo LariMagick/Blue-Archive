@@ -26,8 +26,8 @@ body{
 .header{
     display: flex; align-items: center; justify-content: flex-start;
     background: linear-gradient(to right, #2f9dff, #63b6ff);
+    padding: 0 clamp(20px, 33.333vw - 480px, 800px);
     position: sticky; width: 100%; height: 80px;
-    padding: 0 20px;
 }
 
 .brand{
@@ -71,18 +71,21 @@ body{
 }
 
 .main-wrapper{
-    display: grid; grid-template-columns: 0.3fr 0.7fr;
-    align-items: flex-start; justify-content: center;
+    display: grid; grid-template-columns: 340px 0.7fr;
+    align-items: flex-start; justify-content: start;
     width: 100%; height: calc(100vh - 80px);
     max-width: 1300px; margin: 0 auto;
     padding: 20px; gap: 20px;
     scrollbar-width: none;
-    overflow-y: auto;
+    overflow: auto;
 }
 
-.main-side{
-    max-width: 340px;
+@media (max-width: 1300px){
+    .main-wrapper{
+        margin: 0;
+    }
 }
+
 
 .panel{
     box-shadow: 0px 0px 15px #04bcff8c;
